@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>impian</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: rgb(255, 227, 227);
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #ffffff;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 78%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: rgb(251, 246, 246);
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(248, 248, 248, 0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="bisnis.jpg" class="full-width-image" alt="Cosmetics Branding Project">
+			<h1 class="project-title">Impian/<br>cita-cita</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / My Education
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Mempelajari Bisnis Digital & Teknologi</h2>
+						<p>Saya terus mempelajari berbagai aspek bisnis digital, mulai dari e-commerce, pemasaran online, hingga strategi media sosial. Pengetahuan ini membantu saya memahami tren digital dan bagaimana mengelola bisnis secara efisien menggunakan teknologi..</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Mengembangkan Kreativitas & Inovasi Produk Digital</h2>
+						<ul>
+							<li>Saya ingin menciptakan produk atau layanan digital yang unik, seperti aplikasi, platform online, atau konten kreatif, yang dapat memberikan solusi bagi masalah sehari-hari dan menarik minat pasar.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Membangun Jaringan dan Kolaborasi</h2>
+	
+						<ul>
+							<li>Dalam bisnis digital, networking sangat penting. Saya fokus membangun relasi dengan mentor, pengusaha digital, dan komunitas startup agar bisa belajar dari pengalaman mereka serta membuka peluang kerja sama yang strategis.</li>
+
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Belajar dari Pengalaman dan Tantangan Praktis</h2>
+						<ul>
+							<li>Saya percaya pengalaman nyata adalah guru terbaik. Saya ingin mencoba langsung menjalankan proyek digital, menghadapi tantangan seperti kompetisi pasar dan manajemen risiko, sehingga saya dapat menjadi pengusaha digital yang tangguh dan adaptif.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+						
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+		<footer id="contact">
+		<h2>any questions?<br>
+			find me here <br>sityramadhani.pata@gmail.com</h2>
+		<p>designed & developed by Sity Ramadhani</p>
+	</footer>
+</body>
+
+
+	</html>

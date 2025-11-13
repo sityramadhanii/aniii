@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>hobi</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: rgb(255, 227, 227);
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #ffffff;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: rgb(251, 246, 246);
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(248, 248, 248, 0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="Hobi.jpg" class="full-width-image" alt="Cosmetics Branding Project">
+			<h1 class="project-title">Hobi<br></h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Hobi
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Menikmati Perjalanan Santai</h2>
+						<p>Saya suka jalan-jalan pakai motor karena bisa santai menikmati perjalanan, tidak harus jauh-jauh. Sekadar keliling sekitar rumah atau kota sambil lihat suasana sekitar, angin sepoi-sepoi, dan pemandangan sederhana sudah bikin senang. Rasanya seperti refreshing kecil untuk pikiran.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Melepas penat</h2>
+						<ul>
+							<li>Jalan-jalan dengan motor menjadi cara saya untuk melepas penat setelah belajar atau beraktivitas seharian. Udara segar dan perubahan pemandangan membuat pikiran lebih rileks, sehingga saya merasa lebih segar dan siap menghadapi kegiatan berikutnya.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Waktu Bersama Teman</h2>
+	
+						<ul>
+							<li>Saya juga sering jalan-jalan menggunakan motor bersama teman atau keluarga, misalnya sekadar berkeliling kota, ke taman, atau tempat-tempat sederhana yang dekat. Aktivitas ini memberi momen kebersamaan yang menyenangkan dan mempererat hubungan.</li>
+
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Mengabadikan Momen Perjalana</h2>
+						<ul>
+							<li>Saat jalan-jalan dengan motor, saya suka mengabadikan momen sederhana seperti pemandangan menarik atau kebersamaan dengan teman dan keluarga. Foto atau catatan perjalanan menjadi kenangan berharga yang bisa dilihat kembali kapan saja.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+						
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+		<footer id="contact">
+		<h2>any questions?<br>
+			find me here <br>sityramadhani.pata@gmail.com</h2>
+		<p>designed & developed by Sity Ramadhani</p>
+	</footer>
+</body>
+
+</html>
